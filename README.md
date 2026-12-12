@@ -1,5 +1,6 @@
 # Student Performance Predictor
-
+## How to run
+Download student-mat.csv from the dataset link above and place it in the project folder (or upload it to Google Colab).
 Predicts a student's final maths grade (`G3`, 0 to 20) using the UCI Student Performance dataset (`student-mat.csv`, 395 students, 33 columns).
 
 Dataset: https://archive.ics.uci.edu/dataset/320/student+performance
