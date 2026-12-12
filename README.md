@@ -27,12 +27,15 @@ Python, pandas, matplotlib, scikit-learn, Google Colab
 | Random Forest | Yes | 1.17 | 0.81 |
 | Random Forest | No | 3.08 | 0.27 |
 
+With 5-fold cross-validation, the Random Forest using G1 and G2 had an average R2 of 0.87 (range 0.80 to 0.93).
+
 ## Conclusion
 Random Forest did better than Linear Regression on this test split. Its performance depends heavily on the earlier period grades: without `G1` and `G2`, R2 falls from 0.81 to 0.27, so predicting the final grade before any marks are available is much less reliable.
 
 ## Limitations
 - Small dataset, and only the maths course was used.
 - Results come from a single train/test split; cross-validation would give a more reliable estimate.
+- The model comparison and the test without G1 and G2 use a single train/test split.
 
 ## Files
 - `explore.py`: loading, checks and correlations
